@@ -1,8 +1,8 @@
 // firebase/config.js
-// Uses Firebase Realtime Database — matches your existing setup
+// Uses Firebase Realtime Database 
 
-import { initializeApp } from "https://www.gstatic.com/firebasejs/12.12.0/firebase-app.js";
-import { get, getDatabase, onValue, push, ref, remove, update } from "https://www.gstatic.com/firebasejs/12.12.0/firebase-database.js";
+import { initializeApp } from "firebase/app";
+import { get, getDatabase, onValue, push, ref, remove, update } from "firebase/database";
 
 // Your web app's Firebase configuration
   const firebaseConfig = {
